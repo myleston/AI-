@@ -1,0 +1,9 @@
+{
+  "name": "movin-academy",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests.mjs && node scripts/test-autumn-control.mjs"
+  }
+}

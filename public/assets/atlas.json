@@ -1,0 +1,132 @@
+{
+  "version": 5,
+  "campus": {
+    "file": "campus-atlas.webp",
+    "worldWidth": 1536,
+    "worldHeight": 1024,
+    "regions": {
+      "conference": [
+        70,
+        95,
+        350,
+        295
+      ],
+      "academy": [
+        480,
+        30,
+        590,
+        350
+      ],
+      "japanese": [
+        1120,
+        135,
+        345,
+        251
+      ],
+      "european": [
+        50,
+        450,
+        440,
+        245
+      ],
+      "chinese": [
+        1080,
+        444,
+        405,
+        253
+      ],
+      "auditorium": [
+        570,
+        655,
+        440,
+        252
+      ]
+    }
+  },
+  "character": {
+    "file": "student-atlas.webp",
+    "columns": 4,
+    "rows": 4,
+    "directions": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "walkFrames": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "idleFrame": 1,
+    "alignment": "per-frame alpha bounds, bottom-center foot anchor",
+    "displayHeight": 57
+  },
+  "rooms": {
+    "file": "rooms-atlas.webp",
+    "columns": 2,
+    "rows": 2,
+    "cells": [
+      "jp",
+      "eu",
+      "cn",
+      "event"
+    ]
+  },
+  "corridors": {
+    "file": "corridors-atlas.webp",
+    "columns": 2,
+    "rows": 2,
+    "cells": [
+      "main",
+      "jp",
+      "eu",
+      "cn"
+    ]
+  },
+  "people": {
+    "file": "people-atlas.webp",
+    "columns": 6,
+    "rows": 8,
+    "actions": [
+      "idle",
+      "left",
+      "right",
+      "up",
+      "sit",
+      "wave"
+    ]
+  },
+  "poses": {
+    "file": "poses-atlas.webp",
+    "columns": 6,
+    "rows": 1,
+    "actions": [
+      "sit-up",
+      "sit-down",
+      "sit-left",
+      "sit-right",
+      "wave",
+      "read"
+    ]
+  },
+  "interview": {
+    "file": "interview-atlas.webp",
+    "worldWidth": 768,
+    "worldHeight": 512
+  },
+  "walk": {
+    "file": "walk-atlas.webp",
+    "columns": 8,
+    "rows": 8,
+    "directions": [
+      "down",
+      "left",
+      "right",
+      "up"
+    ],
+    "framesPerDirection": 2,
+    "animation": "one frame per 12 world pixels; shared row scale; bottom-center foot anchor"
+  }
+}

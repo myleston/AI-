@@ -1,0 +1,9 @@
+export const CYCLE_MS=15*60*1000;
+export function dayState(elapsed){const phase=((elapsed%CYCLE_MS)+CYCLE_MS)%CYCLE_MS/CYCLE_MS,hour=(6+phase*24)%24;const darkness=hour>=20||hour<5?.76:hour>=17?(hour-17)/3*.76:hour<7?(7-hour)/2*.76:0;return {hour,darkness,night:hour>=18||hour<6,label:hour>=18||hour<6?'月夜':hour>=16?'黄昏':hour<9?'清晨':'白昼',time:String(Math.floor(hour)).padStart(2,'0')+':'+String(Math.floor(hour%1*60)).padStart(2,'0')};}
+let epoch=Date.now();try{const saved=Number(localStorage.getItem('movin-day-epoch'));if(saved>0)epoch=saved;else localStorage.setItem('movin-day-epoch',String(epoch))}catch{}
+export const currentDay=()=>dayState(Date.now()-epoch);
+export const residents=new Set();
+const lamps={campus:[[460,340],[530,585],[1030,585],[1080,340],[510,730],[1050,730],[520,930],[1040,930]],dorm:[[130,310],[638,310],[384,404]],bedroom:[[530,190],[215,192]]};
+export function drawLamps(c,scene){for(const[x,y]of lamps[scene]||[]){c.fillStyle='#414c4c';c.fillRect(x-3,y-48,6,48);c.fillRect(x-10,y-51,20,4);c.fillStyle='#f8dd91';c.fillRect(x-7,y-46,14,15);c.fillStyle='#65564a';c.fillRect(x-12,y,24,4)}}
+let shade;
+export function lighting(c,scene,w,h,day){if(day.darkness<=0)return;if(!shade){shade=document.createElement('canvas')}shade.width=w;shade.height=h;const g=shade.getContext('2d');g.fillStyle=`rgba(13,23,57,${day.darkness*(scene==='bedroom'?.65:1)})`;g.fillRect(0,0,w,h);g.globalCompositeOperation='destination-out';for(const[x,y]of lamps[scene]||[]){const r=scene==='bedroom'?155:130,gl=g.createRadialGradient(x,y-20,8,x,y-20,r);gl.addColorStop(0,'rgba(0,0,0,.95)');gl.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gl;g.fillRect(x-r,y-20-r,r*2,r*2)}g.globalCompositeOperation='source-over';c.drawImage(shade,0,0);for(const[x,y]of lamps[scene]||[]){const gl=c.createRadialGradient(x,y-25,1,x,y-25,70);gl.addColorStop(0,`rgba(255,206,106,${day.darkness*.35})`);gl.addColorStop(1,'rgba(255,206,106,0)');c.fillStyle=gl;c.fillRect(x-70,y-95,140,140)}}
