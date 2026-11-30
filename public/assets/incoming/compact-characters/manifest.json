@@ -1,0 +1,38 @@
+[
+  {
+    "file": "linxiao-walk.png",
+    "size": [
+      1199,
+      1312
+    ],
+    "mode": "RGBA",
+    "fullyTransparentPercent": 60.41
+  },
+  {
+    "file": "linxiao-pose.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "fullyTransparentPercent": 75.95
+  },
+  {
+    "file": "wangkexin-walk.png",
+    "size": [
+      1619,
+      971
+    ],
+    "mode": "RGBA",
+    "fullyTransparentPercent": 64.97
+  },
+  {
+    "file": "wangkexin-pose.png",
+    "size": [
+      1983,
+      793
+    ],
+    "mode": "RGBA",
+    "fullyTransparentPercent": 71.58
+  }
+]
