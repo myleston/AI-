@@ -1,0 +1,47 @@
+[
+  {
+    "file": "base-library.png",
+    "size": [
+      1672,
+      941
+    ],
+    "mode": "RGB",
+    "transparentPercent": 0
+  },
+  {
+    "file": "base-library-night.png",
+    "size": [
+      1671,
+      941
+    ],
+    "mode": "RGB",
+    "transparentPercent": 0
+  },
+  {
+    "file": "props-library-sheet.png",
+    "size": [
+      1448,
+      1086
+    ],
+    "mode": "RGBA",
+    "transparentPercent": 61.0
+  },
+  {
+    "file": "test-character-linxiao.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "transparentPercent": 68.58
+  },
+  {
+    "file": "test-scale-sheet.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "transparentPercent": 68.96
+  }
+]
