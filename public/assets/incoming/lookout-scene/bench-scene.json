@@ -1,0 +1,80 @@
+{
+  "canvas": {
+    "width": 1672,
+    "height": 941
+  },
+  "actor": {
+    "columns": 4,
+    "rows": 2,
+    "cellWidth": 444,
+    "cellHeight": 444,
+    "destination": {
+      "x": 153,
+      "y": 323,
+      "width": 471,
+      "height": 471
+    },
+    "idle": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "pageTurn": [
+      4,
+      5,
+      6
+    ],
+    "lookUp": 7
+  },
+  "drawOrder": {
+    "day": [
+      "scene-sky-day.png",
+      "scene-mountains-far.png",
+      "scene-hills-mid.png",
+      "scene-foreground.png",
+      "scene-linxiao-reading.png",
+      "scene-bench-occlusion.png"
+    ],
+    "night": [
+      "scene-sky-night.png",
+      "scene-mountains-far-night.png",
+      "scene-hills-mid-night.png",
+      "scene-foreground-night.png",
+      "scene-linxiao-reading-night.png",
+      "scene-bench-occlusion-night.png"
+    ]
+  },
+  "atlases": {
+    "props-slope.png": {
+      "columns": 4,
+      "rows": 2,
+      "cellWidth": 512,
+      "cellHeight": 456
+    },
+    "scene-clouds.png": {
+      "columns": 5,
+      "rows": 1,
+      "cellWidth": 544,
+      "cellHeight": 320
+    },
+    "scene-birds.png": {
+      "columns": 6,
+      "rows": 1,
+      "cellWidth": 256,
+      "cellHeight": 320
+    },
+    "book-covers.png": {
+      "columns": 5,
+      "rows": 1,
+      "cellWidth": 440,
+      "cellHeight": 616
+    },
+    "props-library-2.png": {
+      "columns": 3,
+      "rows": 1,
+      "cellWidth": 724,
+      "cellHeight": 724
+    }
+  }
+}
